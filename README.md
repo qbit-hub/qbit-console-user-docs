@@ -35,6 +35,8 @@ bun run check
 
 ## Documentation policy
 
+Before creating or moving documentation, read the [documentation architecture guide](docs/README.md) and the target directory guide. Classify the content by audience and update the affected directory guides when their structure changes.
+
 Document only customer-facing behavior supported by the current Qbit Console product contract. Preview surfaces such as Qbit Cloud, workload deployment, managed DNS, hosted registry/npm cache, wallet, and hourly hosting metering must remain clearly labeled **Coming soon** until their operational workflows exist.
 
 ## GitHub Pages

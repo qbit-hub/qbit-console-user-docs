@@ -5,6 +5,21 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import {resolveDocsSiteConfig} from './src/config/site-deployment';
 
 const {url, baseUrl} = resolveDocsSiteConfig();
+const consumerDocsPath = 'docs/consumer-facing';
+const approvedDocs = [
+  'alerts-notifications.md',
+  'billing.md',
+  'coming-soon.md',
+  'getting-started.md',
+  'monitoring.md',
+  'remote-operations.md',
+  'remote-servers.md',
+  'security.md',
+  'settings.md',
+  'troubleshooting.md',
+  'workload-deployment.md',
+  'workspaces.md',
+];
 
 const config: Config = {
   title: 'Qbit Console',
@@ -34,9 +49,12 @@ const config: Config = {
       'classic',
       {
         docs: {
+          path: consumerDocsPath,
+          include: approvedDocs,
+          exclude: ['**/README.md'],
           routeBasePath: 'guide',
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/qbit-hub/qbit-console-user-docs/edit/main/docs/',
+          editUrl: `https://github.com/qbit-hub/qbit-console-user-docs/edit/main/${consumerDocsPath}/`,
         },
         blog: false,
         theme: {customCss: './src/css/custom.css'},
@@ -52,7 +70,7 @@ const config: Config = {
         indexBlog: false,
         indexPages: true,
         docsRouteBasePath: 'guide',
-        docsDir: 'docs',
+        docsDir: consumerDocsPath,
         highlightSearchTermsOnTargetPage: true,
         explicitSearchResultPath: true,
       },

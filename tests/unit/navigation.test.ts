@@ -18,7 +18,7 @@ const docIds = [
   "troubleshooting",
 ] as const;
 
-const faDoc = (id: string) => resolve(process.cwd(), "docs", `${id}.md`);
+const faDoc = (id: string) => resolve(process.cwd(), "docs/consumer-facing", `${id}.md`);
 const enDoc = (id: string) =>
   resolve(process.cwd(), "i18n/en/docusaurus-plugin-content-docs/current", `${id}.md`);
 
