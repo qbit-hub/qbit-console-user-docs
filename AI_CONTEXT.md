@@ -1,6 +1,6 @@
 # Qbit Console User Docs — AI Context
 
-This repository is the public, bilingual end-user documentation site for Qbit Console.
+This repository is the canonical source for public, bilingual Qbit Console end-user documentation.
 
 ## Canonical product context
 
@@ -12,15 +12,10 @@ Preview-only product areas must remain labeled Coming soon until the correspondi
 
 When behavior changes, reconcile documentation against the current `qbit-console-web` user-facing routes/translations and the canonical API contract rather than relying on stale prose.
 
-## Site conventions
+## Publication conventions
 
-- Default locale: Persian (`fa-IR`, RTL)
-- Secondary locale: English (`/en/`, LTR)
-- Brand seed: Qbit Console blue `#357da1`
-- Typography: Vazirmatn variable
-- Package manager: Bun 1.4.0
-- Static generator: Docusaurus 3 with React and offline local search
-- Deployment: GitHub Pages via GitHub Actions
+- Persian guides under docs/consumer-facing/ and English translations under docs/i18n/en/ are published through the central Qbit Developer Docs Portal.
+- Shared documentation assets live under docs/assets/.
 
 <!-- qbit-toolkit:ai-context:start -->
 ## Zero-touch lifecycle
