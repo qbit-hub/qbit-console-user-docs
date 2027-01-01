@@ -18,8 +18,7 @@
 ## Engineering rules
 
 - The Qbit Developer Docs Portal owns the site, navigation, and search. Keep this repository's Markdown, translations, and referenced assets in place.
-- Run `node --test .github/pages/docs-contract.test.mjs` and `node .github/pages/build.mjs` before merging redirect or documentation changes.
-- GitHub Pages deploys only through the Actions workflow; do not commit built output.
+- Run `node --test .github/tests/docs-contract.test.mjs` before merging documentation changes.
 
 <!-- qbit-toolkit:ai-context:start -->
 ## AI context lifecycle
