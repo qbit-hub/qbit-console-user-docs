@@ -10,18 +10,15 @@
 ## Documentation rules
 
 - Persian is the default locale; English pages live under `i18n/en/docusaurus-plugin-content-docs/current/`.
-- Keep Persian and English sidebar coverage in parity.
+- Keep Persian and English guide coverage in parity. The Portal owns the sidebar.
 - Prefer user-facing terminology from `qbit-console-web` over invented product language.
 - Security-sensitive fields must never be described as accepting raw passwords, tokens, private keys, or signing secrets when the product contract accepts opaque references/write-only values.
 - Explicitly distinguish passive resource snapshots from active polling.
 
 ## Engineering rules
 
-- `qbit-ai-toolkit/website` is the canonical Qbit documentation template. Clone its structure, shared CSS, homepage layout, Docusaurus/React/Bun/search stack, RTL/LTR behavior, tests, and deployment conventions; override only product content, product routes/assets, locale-default routing, base paths, and repository-specific links. Pin the consumed template revision in `template.source.json`.
-- Bun is the canonical package manager/runtime.
-- Use Docusaurus 3 + React + TypeScript with offline local search.
-- Every code change must preserve unit, integration, and E2E coverage.
-- Run `bun run check` before merging.
+- The Qbit Developer Docs Portal owns the site, navigation, and search. Keep this repository's Markdown, translations, and referenced assets in place.
+- Run `node --test .github/pages/docs-contract.test.mjs` and `node .github/pages/build.mjs` before merging redirect or documentation changes.
 - GitHub Pages deploys only through the Actions workflow; do not commit built output.
 
 <!-- qbit-toolkit:ai-context:start -->
