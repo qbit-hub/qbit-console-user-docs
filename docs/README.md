@@ -28,7 +28,7 @@ docs/
     └── *.md          Existing guides listed in the consumer-facing guide
 ```
 
-The Docusaurus application and its static branding live outside `docs/`. Docusaurus manages English translations under `i18n/en/docusaurus-plugin-content-docs/current/`. Each translated Markdown file uses the same relative filename and document ID as its Persian page. Persian is RTL at `/guide/…` and English is LTR at `/en/guide/…`. Keep translated pages and sidebar entries in parity, using actual translations.
+English translations live under `docs/i18n/en/`, and documentation branding lives under `docs/assets/`. Each translated Markdown file uses the same relative filename and document ID as its Persian page. Persian is RTL at `/guide/…` and English is LTR at `/en/guide/…`. Keep translated pages and sidebar entries in parity, using actual translations.
 
 ## File Organization Rules
 
@@ -49,4 +49,4 @@ For example, `consumer-facing/remote-servers.md` is the correct home for custome
 
 Internal content is permanently excluded from consumer-facing routes, navigation, and search. Directory guides are maintainer guidance and remain outside publication.
 
-Consumer-facing membership establishes eligibility. The standalone site uses exact approved filenames in [Docusaurus configuration](../docusaurus.config.ts). Its English translation paths mirror that set. Shared publication through the Qbit Developer Docs Portal requires a separate exact-path allowlist for documents, translations, and assets and a complete immutable commit SHA. Review Portal path and pin updates separately from source-tree changes.
+Consumer-facing membership establishes eligibility. English translations mirror those source filenames. The Qbit Developer Docs Portal publishes documents, translations, and assets from its exact-path allowlist at a full source commit SHA.

@@ -9,7 +9,7 @@
 
 ## Documentation rules
 
-- Persian is the default locale; English pages live under `i18n/en/docusaurus-plugin-content-docs/current/`.
+- Persian is the default locale; English pages live under `docs/i18n/en/`.
 - Keep Persian and English guide coverage in parity. The Portal owns the sidebar.
 - Prefer user-facing terminology from `qbit-console-web` over invented product language.
 - Security-sensitive fields must never be described as accepting raw passwords, tokens, private keys, or signing secrets when the product contract accepts opaque references/write-only values.

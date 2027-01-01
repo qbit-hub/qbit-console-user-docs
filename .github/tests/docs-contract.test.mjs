@@ -14,6 +14,6 @@ const guides = [
 test('preserves both locales for each Console guide', () => {
   for (const id of guides) {
     assert.ok(exists(`docs/consumer-facing/${id}.md`), `fa:${id}`);
-    assert.ok(exists(`i18n/en/docusaurus-plugin-content-docs/current/${id}.md`), `en:${id}`);
+    assert.ok(exists(`docs/i18n/en/${id}.md`), `en:${id}`);
   }
 });

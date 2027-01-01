@@ -31,7 +31,7 @@ consumer-facing/
 └── workspaces.md            Accounts and workspaces
 ```
 
-The [parent guide](../README.md) explains the bilingual layout. English uses matching filenames and IDs under [the Docusaurus-managed translation directory](../../i18n/en/docusaurus-plugin-content-docs/current/).
+The [parent guide](../README.md) explains the bilingual layout. English uses matching filenames and IDs under [the English translation directory](../i18n/en/).
 
 ## File Organization Rules
 
@@ -43,4 +43,4 @@ Read the [parent guide](../README.md) and this file before editing or moving a g
 
 ## Publication Rules
 
-Membership alone does not authorize publication. Every standalone page must match an exact filename in the [Docusaurus publication list](../../docusaurus.config.ts), with its English counterpart at the matching locale path. Shared publication requires explicit document, translation, and asset entries in the Portal’s exact-path allowlist and an immutable full source commit SHA. This README is maintainer guidance and is excluded from public pages, navigation, and search.
+The Portal publishes only documents, translations, and assets in its exact-path allowlist at a full source commit SHA. This README is maintainer guidance and is excluded from public pages, navigation, and search.

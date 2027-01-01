@@ -10,7 +10,7 @@ This internal directory serves maintainers, contributors, architects, and develo
 
 ## Placement Rules
 
-A decision about preserving Docusaurus route IDs or a procedure for debugging the local documentation build belongs here. A customer guide for connecting a remote server belongs under [consumer-facing documentation](../consumer-facing/README.md).
+A decision about preserving public route IDs or a procedure for debugging the Portal documentation build belongs here. A customer guide for connecting a remote server belongs under [consumer-facing documentation](../consumer-facing/README.md).
 
 ## Directory Tree
 

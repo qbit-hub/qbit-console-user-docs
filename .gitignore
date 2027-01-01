@@ -1,7 +1,5 @@
 node_modules/
-.docusaurus/
 build/
-.bun-tmp/
 playwright-report/
 test-results/
 coverage/
